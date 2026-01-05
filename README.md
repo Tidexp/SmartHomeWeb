@@ -2,6 +2,27 @@
 
 A web-based smart home system with face recognition door lock and sensor monitoring, powered by ESP32-CAM and Node.js.
 
+## 🚀 Quick Start
+
+```bash
+# 1. Clone the repository
+git clone https://github.com/Tidexp/SmartHomeWeb.git
+cd SmartHomeWeb
+
+# 2. Install dependencies
+npm install
+
+# 3. Start the server
+node index.js
+
+# 4. Open your browser
+# Navigate to: http://localhost:3000
+```
+
+That's it! The web interface should now be running.
+
+> **Note**: The application includes a pre-configured database connection for testing. For production use, please configure your own PostgreSQL database (see [Configuration](#3-configure-database) section).
+
 ## Features
 
 - 🔐 **Face Recognition Door Lock**: Enroll and recognize faces to control door access
